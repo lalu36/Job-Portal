@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home | Job Portal</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <button onclick="logout()" style="float:right; margin: 10px; background: #dc2626; color: white; padding: 0.5rem 1rem; border: none; border-radius: 5px;">
+  Logout
+</button>
+
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow p-4">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-xl font-bold text-blue-700">JobPortal</h1>
+      <ul class="flex space-x-6">
+        <li><a href="index.html" class="text-blue-600 font-semibold">Home</a></li>
+        <li><a href="jobs.html" class="text-gray-700 hover:text-blue-600">Jobs</a></li>
+         <li><a href="about.html" class="text-gray-700 hover:text-blue-600">About</a></li>
+          <li><a href="contact .html" class="text-gray-700 hover:text-blue-600">contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  
+
+  <!-- Hero Section -->
+  <header class="bg-blue-700 text-white text-center py-20">
+    <h2 class="text-4xl font-bold mb-4">Find Your Dream Job</h2>
+    <p class="text-lg">Explore top companies and apply to the best job opportunities today.</p>
+    <a href="jobs.html" class="inline-block mt-6 bg-white text-blue-700 px-6 py-2 font-medium rounded shadow hover:bg-gray-100">Browse Jobs</a>
+</header>
+
+
+  <!-- Content Section -->
+  <section class="max-w-5xl mx-auto p-8 text-center">
+    <h3 class="text-2xl font-semibold mb-4">Why Use JobPortal?</h3>
+    <div class="grid md:grid-cols-3 gap-8 text-left mt-6">
+      <div class="bg-white p-6 rounded shadow">
+        <h4 class="text-lg font-bold mb-2">Verified Companies</h4>
+        <p>All job listings are from trusted, verified organizations.</p>
+      </div>
+      <div class="bg-white p-6 rounded shadow">
+        <h4 class="text-lg font-bold mb-2">Quick Applications</h4>
+        <p>Apply to jobs with just your name, email, and resume.</p>
+      </div>
+      <div class="bg-white p-6 rounded shadow">
+        <h4 class="text-lg font-bold mb-2">Free and Simple</h4>
+        <p>No sign-up needed. Start applying immediately with no cost.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-100 text-center text-sm text-gray-600 py-4">
+    © 2025 JobPortal. All rights reserved.
+  </footer>
+  <script>
+  function logout() {
+    localStorage.removeItem("loggedIn");
+    alert("You have been logged out.");
+    window.location.href = "login.html";
+  }
+
+  // Optional: Redirect to login if not logged in
+  if (localStorage.getItem("loggedIn") !== "true") {
+    window.location.href = "login.html";
+  }
+</script>
+
+
+</body>
+</html>

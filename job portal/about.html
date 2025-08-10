@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About | Job Portal</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md p-4">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold text-blue-700">JobPortal</a>
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="index.html" class="text-gray-700 hover:text-blue-600">Home</a></li>
+        <li><a href="jobs.html" class="text-gray-700 hover:text-blue-600">Jobs</a></li>
+        <li><a href="about.html" class="text-gray-700 hover:text-blue-600">About</a></li>
+         <li><a href="contact .html" class="text-grey-700 hover:text-blue-600">contact</a></li>
+      </ul>
+      <button id="menu-toggle" class="md:hidden text-blue-700 focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <ul id="mobile-menu" class="md:hidden px-4 pt-2 pb-4 space-y-2 hidden">
+      <li><a href="index.html" class="block text-gray-700 hover:text-blue-600">Home</a></li>
+      <li><a href="jobs.html" class="block text-gray-700 hover:text-blue-600">Jobs</a></li>
+      <li><a href="about.html" class="block text-grey-700 hover:text-blue-600 ">About</a></li>
+      <li><a href="contact .html" class="block text-grey-700 hover:text-blue-600">contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- About Content -->
+  <header class="bg-blue-700 text-white p-8 text-center">
+    <h1 class="text-3xl font-bold mb-2">About JobPortal</h1>
+    <p class="text-lg">Connecting talents with top opportunities across India.</p>
+  </header>
+
+  <main class="max-w-5xl mx-auto p-6">
+    <section class="mb-8">
+      <h2 class="text-2xl font-semibold mb-3">Our Mission</h2>
+      <p class="text-gray-700 leading-relaxed">
+        At JobPortal, we aim to simplify the job search process for candidates and provide employers with access to a wide pool of talented professionals. Whether you're looking for a remote role or on-site opportunity, we've got you covered.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-semibold mb-3">Meet the Team</h2>
+      <div class="grid md:grid-cols-3 gap-6 mt-4">
+        <div class="bg-white rounded shadow p-4 text-center">
+          <h3 class="font-bold text-lg mb-1">PRAKASH</h3>
+          <p class="text-gray-600">Founder & CEO</p>
+        </div>
+        <div class="bg-white rounded shadow p-4 text-center">
+          <h3 class="font-bold text-lg mb-1">LALU</h3>
+          <p class="text-gray-600">Lead Developer</p>
+        </div>
+        <div class="bg-white rounded shadow p-4 text-center">
+          <h3 class="font-bold text-lg mb-1">BHAI</h3>
+          <p class="text-gray-600">Product Designer</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-gray-100 text-center text-sm text-gray-600 py-4">
+    &copy; 2025 JobPortal. All rights reserved.
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('menu-toggle').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
